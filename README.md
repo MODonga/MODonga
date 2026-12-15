@@ -11,5 +11,5 @@ Full-stack developer in Cairo. Laravel, Next.js and MySQL.
 
 ## Elsewhere
 
-- [mohamed-elsayed.com](https://mohamed-elsayed.com)
-- [linkedin.com/in/mohamed-elsayedmc](https://www.linkedin.com/in/mohamed-elsayedmc)
+- [Portfolio](https://mohamed-elsayed-portfolio-three.vercel.app)
+- [LinkedIn](https://www.linkedin.com/in/modonga)
